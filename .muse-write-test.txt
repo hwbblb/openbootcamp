@@ -1,1 +1,0 @@
-Muse write-permission test - temporary file, will be deleted.
